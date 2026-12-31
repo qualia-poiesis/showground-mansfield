@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 113344,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-mansfield\\dist\\showground-mansfield.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-mansfield/dist/showground-mansfield.10d",
     "sha256": "c230c3226bb7952b383ba1e328dadaa4a70b8cf40393caf30be522cec55d1204"
   },
   "textures": {
