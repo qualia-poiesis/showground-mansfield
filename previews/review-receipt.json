@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      246.75,
-      10.779999732971191,
-      246.75
+      251.66314697265625,
+      10.83650016784668,
+      251.66314697265625
     ],
     "bounds_min": [
-      -246.75,
-      0.0,
-      -246.75
+      -251.66314697265625,
+      -0.01589583232998848,
+      -251.66314697265625
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 984.93603515625,
+    "camera_distance": 1004.5445556640625,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      5.389999866485596,
+      5.41030216217041,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 984.93603515625,
+    "requested_camera_distance": 1004.5445556640625,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 6480,
-    "vertex_count": 3302,
+    "triangle_count": 46992,
+    "vertex_count": 23558,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 113344,
-    "path": "\\/?/<workspace>/poiesis/showground-mansfield/dist/showground-mansfield.10d",
-    "sha256": "c230c3226bb7952b383ba1e328dadaa4a70b8cf40393caf30be522cec55d1204"
+    "bytes": 643456,
+    "path": "\\\\?\\C:\\github\\poiesis\\showground-mansfield\\dist\\showground-mansfield.10d",
+    "sha256": "091ecd7dad899aff0032682f43dd131988bc06834f34810f680ec333f4fc59ef"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/showground-mansfield.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-mansfield\\dist\\showground-mansfield.hmc",
+    "hmc_sha256": "8717accfd33607024b71a0b2c40ffc8203c50fb3d7d43766c99f6bf7193992b6",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 161925,
-      "camera_distance_applied": 984.93603515625,
-      "camera_distance_requested": 984.93603515625,
+      "bytes": 674624,
+      "camera_distance_applied": 1004.5445556640625,
+      "camera_distance_requested": 1004.5445556640625,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        5.389999866485596,
+        5.41030216217041,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "cfd3cbead5fbe7053901748527f41a8c0284a5637fa50e1ace2ec13d2cb1fd99",
-      "width": 2048
+      "height": 768,
+      "sha256": "0f0fc55886e236d58c6df7195af3ebfe42b9978bf4f595f748f3fd616dcca5e9",
+      "width": 768
     },
     {
-      "bytes": 109653,
-      "camera_distance_applied": 984.93603515625,
-      "camera_distance_requested": 984.93603515625,
+      "bytes": 663001,
+      "camera_distance_applied": 1004.5445556640625,
+      "camera_distance_requested": 1004.5445556640625,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        5.389999866485596,
+        5.41030216217041,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "910c76d6132453d8eb1483bde3c657a4200f2ff9c6672076038b7fa5df1f3c19",
-      "width": 2048
+      "height": 768,
+      "sha256": "e058c4c59c7ad943154d0e39bdaac9067c9efbfe8c5a70f5ff1bf27cb7d28da8",
+      "width": 768
     },
     {
-      "bytes": 113022,
-      "camera_distance_applied": 984.93603515625,
-      "camera_distance_requested": 984.93603515625,
+      "bytes": 662754,
+      "camera_distance_applied": 1004.5445556640625,
+      "camera_distance_requested": 1004.5445556640625,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        5.389999866485596,
+        5.41030216217041,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "abe955e1e478f42e1c273b63ad3a69a44a153a3f9fc6b299dae60a98865198a4",
-      "width": 2048
+      "height": 768,
+      "sha256": "813fe28aacc2f119a0cf4546dc0b8605d3760d6f0b369a1f4be320613341718d",
+      "width": 768
     }
   ]
 }
