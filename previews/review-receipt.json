@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 643456,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-mansfield\\dist\\showground-mansfield.10d",
+    "path": "showground-mansfield/dist/showground-mansfield.10d",
     "sha256": "091ecd7dad899aff0032682f43dd131988bc06834f34810f680ec333f4fc59ef"
   },
   "textures": {
     "asset_key": "outputs/showground-mansfield.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-mansfield\\dist\\showground-mansfield.hmc",
+    "hmc_path": "showground-mansfield/dist/showground-mansfield.hmc",
     "hmc_sha256": "8717accfd33607024b71a0b2c40ffc8203c50fb3d7d43766c99f6bf7193992b6",
     "requested": 0,
     "resident": 0
